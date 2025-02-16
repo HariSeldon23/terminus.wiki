@@ -72,5 +72,3 @@ The control and use of mineral resources remains central to human expansion into
 - Potential for new mineral discoveries in transformed Arctic regions
 
 *Related Articles: "Helium-3 Mining Operations", "Sustainable Resource Management", "Arctic Resource Wars", "Lunar Harvester Swarms"*
-
-Would you like me to expand on any of these sections or create detailed entries for specific resources?
