@@ -36,5 +36,3 @@ Through the comm came their chatter, discussing ways to improve their EVA suits,
 Alex looked at his reflection in the observation window, superimposed over the scene. Behind him, Earth continued its silent watch, while before him, humanity's children reached for the stars, shedding their earthbound limitations with each passing day.
 
 The butterfly's funeral had been Marcus's last display of pure emotion. Alex hadn't recognized its significance then. Hadn't known it was a farewell to his son's humanity.
-
-Would you like me to continue with the next section, or would you like any adjustments to this opening?
